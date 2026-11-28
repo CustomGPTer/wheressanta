@@ -1,9 +1,10 @@
-Where's Santa 1.0.1
+Where's Santa 1.0.2
 
-- Santa, his elves and the reindeer are now painted in a richer storybook style: a fuller beard and moustache, twinkly eyes, real gloved hands, velvet and fur, and warm lamplit rooms.
-- A new voice, Old Father Christmas: deeper, older and gruffer. It is now Santa's voice, and Classic Santa is still there to choose in the grown-ups' area.
-- On Santa's calls, he now waits for your child to finish answering before he carries on, and grown-ups have a small pause button. Santa only listens for talking; nothing is recorded or kept.
-- Santa's words along the bottom of his messages now always fit on screen, on every phone.
+- Fixed: the countdowns on Home, the tracker and the bedtime screen could stop the app on Android 10 and 11. They now work on every phone from Android 10.
+- Children's names now wrap onto a second line on narrow phones instead of being cut off, and the Grown-ups label in the bottom bar always fits.
+- On Santa's calls, Mute now stops Santa listening for an answer, and Speaker turns Santa down or back up.
+
+Also in 1.0.1: Santa, his elves and the reindeer painted in a richer storybook style, the deeper Old Father Christmas voice, and Santa waiting for answers on calls with a pause button for grown-ups.
 
 For Android 10 or later. No adverts, no account and no internet permission.
 
