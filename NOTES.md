@@ -1,9 +1,12 @@
-Where's Santa 1.0.3
+Where's Santa 1.0.7
 
-- Santa now says words the way they are said here when they could be said more than one way: Mrs Claus (klors), "close your eyes" and "very close", "I've read" and "I'll read", "where Santa lives".
-- Times and years are said naturally: "twelve minutes past two in the morning", "eighteen forty-three". St Nicholas is Saint Nicholas.
-- Over 120 UK and Irish towns that are easy to say wrongly, such as Reading, Bicester, Towcester, Alnwick, Keighley and Cobh, are said as locals say them.
-- New in Grown-ups > Home area: hear how Santa says your town, and type it how it sounds if he gets it wrong.
+- Five new Santa voices, seven in all: Jolly Santa, Gentle Santa, Authentic Santa, Magical Santa and Gentle Grandad join Old Father Christmas and Classic Santa. Choose how fast he talks.
+- Eight Christmas games, including Reindeer Flight with ten levels, and 24 colouring pages.
+- Write to Santa has a bigger wish box, and Catch the Presents keeps the basket clear of fingers.
+- In Grown-ups: Reset Christmas progress after testing (your family's details are kept), or Factory reset to set up again. Each is explained before you press it and asks you to confirm.
+- Preview Christmas Eve no longer changes the real night, and a Christmas Eve checklist helps grown-ups get ready.
+- Christmas Eve alerts can be set to the exact minute if you allow it.
+- Every reindeer name fits its stable on every phone, and videos, calls and games fill the whole screen.
 
 For Android 10 or later. No adverts, no account and no internet permission.
 
