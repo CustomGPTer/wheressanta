@@ -10,7 +10,36 @@
 
 ## About Where's Santa
 
-A private Santa tracker for Android 10 and later. Follow Santa around the world on Christmas Eve on a live globe, all the way to your home. Santa sends video messages and letters that say your children's names and rings them on a video call, with an advent calendar, Nice List certificate, games, colouring and carols. No adverts, no account and no internet permission.
+Where's Santa tracks Santa around the world on Christmas Eve on a live globe, all the way to your home. Santa sends video messages and letters that say your children's names, rings them on a video call, and there is an advent calendar, Nice List certificate, games, colouring and carols. It has no internet permission.
+
+### The Christmas Eve tracker
+
+- **A live globe:** A glowing night-and-day globe with Santa's sleigh, a gold trail of every stop and your home marked. Spin it, zoom it, or let it follow the sleigh.
+- **714 stops worldwide:** Every capital and every city of a million people, from Kiritimati to the last stop in the Pacific, each visited between midnight and 6am local time.
+- **Your home, on time:** Santa reaches your home at the time you choose, and the tracker counts down to it. Presents delivered and miles flown tick up all night.
+- **Preview Christmas Eve:** Grown-ups can run the whole night early, sped up, to see exactly what the children will see.
+
+### Messages from Santa
+
+- **12 video messages:** Painted scenes from the workshop, the stables, the kitchen and the sleigh, where Santa says each child's name and it appears in gold. New ones open on Christmas Eve and Christmas morning.
+- **Seven Santa voices:** Old Father Christmas, Classic, Jolly, Gentle, Authentic and Magical Santa, or Gentle Grandad, all made on the phone itself with your children's names, wishes and good deeds. Choose how fast he talks, hear how he says each name and your town, and type a sound-alike spelling or record a name if he gets it wrong.
+- **Video calls:** Santa rings with a real-looking call screen, now or at a time you set. He waits for your child to finish answering, and grown-ups can pause him.
+- **A letter every day:** 24 letters from Santa in December, written to your children by name, which he can read out loud.
+
+### Christmas fun
+
+- **Advent calendar:** 24 doors with jokes, stories, things to make and do, and carols.
+- **Nice List scanner and certificate:** Scan each child for the Nice List, then save a certificate as a PDF to print.
+- **Games, colouring and carols:** Eight Christmas games, including Reindeer Flight with ten levels, 24 colouring pages, and a jukebox of eight carols with the words.
+- **Write to Santa:** Children write their own letter, sign it with a finger and post it to the North Pole.
+
+### Christmas Eve and morning
+
+- **Treats for Santa:** Choose what to leave out for Santa and the reindeer, and see it eaten on Christmas morning.
+- **Bedtime screen:** A dim screen, a goodnight from Santa and a lullaby with a sleep timer.
+- **Alerts for grown-ups:** Take-off, bedtime, Santa an hour away and Christmas morning, made on the phone with no names shown.
+- **Home-screen widgets:** A countdown to Christmas and a live Santa tracker on your home screen.
+- **Start fresh:** Grown-ups can reset the Christmas progress after trying everything out, keeping the family's details, or set the app up again from scratch.
 
 ## Download the Where's Santa APK
 
